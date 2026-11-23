@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <title>Política de cookies | MODELUX</title>
+  <meta name="description" content="Qué cookies usa MODELUX y cómo cambiar tu elección."/>
+  <link rel="canonical" href="https://modelux.cl/cookies"/>
+  <meta name="robots" content="index, follow"/>
+  <meta name="theme-color" content="#f5f0ea"/>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"/>
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"/>
+  <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <meta name="google-adsense-account" content="ca-pub-6856281244635097"/>
+</head>
+<body>
+<header class="legal-header">
+  <a class="logo" href="/" aria-label="MODELUX, volver a la tienda">MODE<span>LUX</span></a>
+  <a class="legal-back" href="/">← Volver a la tienda</a>
+</header>
+<main class="legal">
+<h1>Política de cookies</h1>
+<p class="legal-date">Última actualización: 23 de noviembre de 2026</p>
+
+<p>Las cookies y el almacenamiento local son pequeños archivos o datos que el sitio guarda en tu navegador. Aquí explicamos cuáles usa MODELUX y cómo cambiar tu elección.</p>
+
+<h2>Necesarias</h2>
+<p>Hacen funcionar el sitio y no se pueden desactivar.</p>
+<table>
+<thead><tr><th>Nombre</th><th>Para qué sirve</th><th>Duración</th></tr></thead>
+<tbody>
+<tr><td><code>modelux_cart</code></td><td>Recuerda las prendas de tu carrito.</td><td>Hasta que lo borres</td></tr>
+<tr><td><code>modelux_favs</code></td><td>Recuerda tus prendas favoritas.</td><td>Hasta que lo borres</td></tr>
+<tr><td><code>modelux_consent</code></td><td>Guarda tu elección sobre cookies.</td><td>Hasta que lo borres</td></tr>
+<tr><td>Sesión de Firebase</td><td>Solo para la persona administradora, mantiene su sesión iniciada.</td><td>Hasta cerrar sesión</td></tr>
+</tbody>
+</table>
+
+<h2>De publicidad (solo si las aceptas)</h2>
+<p>Si pulsas <strong>Aceptar publicidad</strong>, se carga Google AdSense, que puede usar cookies y identificadores propios y de terceros para mostrar anuncios. Puedes conocer cómo Google usa esa información en su <a href="https://policies.google.com/technologies/ads?hl=es" target="_blank" rel="noopener">página sobre publicidad</a>. Si eliges <strong>Solo necesarias</strong>, AdSense no se carga.</p>
+
+<h2>Cambiar tu elección</h2>
+<p>Puedes cambiarla cuando quieras:</p>
+<p><button type="button" class="legal-btn" onclick="openCookiePrefs()">Cambiar preferencias de cookies</button></p>
+<p>También puedes borrar las cookies y los datos del sitio desde la configuración de tu navegador.</p>
+
+<p>Más información sobre el tratamiento de tus datos en la <a href="/privacidad">política de privacidad</a>.</p>
+</main>
+<footer>
+  © <span id="year"></span> MODELUX &nbsp;·&nbsp;
+  <a href="/privacidad">Privacidad</a> &nbsp;·&nbsp;
+  <a href="/cookies">Cookies</a> &nbsp;·&nbsp;
+  <a href="/terminos">Términos</a> &nbsp;·&nbsp;
+  <a href="#" onclick="openCookiePrefs();return false">Preferencias de cookies</a>
+</footer>
+<script src="consent.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

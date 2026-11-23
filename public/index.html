@@ -28,9 +28,19 @@
   <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
-
-  <!-- Google AdSense -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6856281244635097" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-6856281244635097"/>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "OnlineStore",
+    "name": "MODELUX",
+    "url": "https://modelux.cl/",
+    "logo": "https://modelux.cl/favicon-192.png",
+    "description": "Ropa elegida. Arma tu pedido y envíalo por WhatsApp.",
+    "areaServed": "CL",
+    "currenciesAccepted": "CLP"
+  }
+  </script>
 </head>
 <body>
 
@@ -149,7 +159,11 @@
 </main>
 
 <footer>
-  © 2025 MODELUX &nbsp;·&nbsp;
+  © <span id="year"></span> MODELUX &nbsp;·&nbsp;
+  <a href="/privacidad">Privacidad</a> &nbsp;·&nbsp;
+  <a href="/cookies">Cookies</a> &nbsp;·&nbsp;
+  <a href="/terminos">Términos</a> &nbsp;·&nbsp;
+  <a href="#" onclick="openCookiePrefs();return false">Preferencias de cookies</a> &nbsp;·&nbsp;
   <a id="adminLink" onclick="openLogin()">Administrador</a>
 </footer>
 
@@ -243,6 +257,7 @@
 <div class="toast" id="toast" role="status"></div>
 
 <!-- Lógica JavaScript -->
+<script src="consent.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

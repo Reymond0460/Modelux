@@ -831,6 +831,7 @@ if (zone) {
 document.getElementById('searchInput').addEventListener('input', e => { searchQuery = e.target.value; renderProducts(); });
 document.getElementById('tipoSelect').addEventListener('change', e => { currentTipo = e.target.value; renderProducts(); });
 document.getElementById('sortSelect').addEventListener('change', e => { sortMode = e.target.value; renderProducts(); });
+document.getElementById('year').textContent = new Date().getFullYear();
 init();
 
 /* ══════════════════════════════════════════════════
