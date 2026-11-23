@@ -58,12 +58,32 @@
 <h2>9. Ley aplicable</h2>
 <p>Estos términos se rigen por las leyes de Chile. Para consultas, escríbenos por <a href="https://wa.me/56940916058" target="_blank" rel="noopener">WhatsApp</a>.</p>
 </main>
-<footer>
-  © <span id="year"></span> MODELUX &nbsp;·&nbsp;
-  <a href="/privacidad">Privacidad</a> &nbsp;·&nbsp;
-  <a href="/cookies">Cookies</a> &nbsp;·&nbsp;
-  <a href="/terminos">Términos</a> &nbsp;·&nbsp;
-  <a href="#" onclick="openCookiePrefs();return false">Preferencias de cookies</a>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="/" aria-label="MODELUX, inicio">MODE<span>LUX</span></a>
+      <p>Ropa elegida, lista en un mensaje.</p>
+    </div>
+    <nav class="footer-col" aria-label="Información legal">
+      <h3>Información</h3>
+      <ul>
+        <li><a href="/privacidad">Privacidad</a></li>
+        <li><a href="/cookies">Cookies</a></li>
+        <li><a href="/terminos">Términos y condiciones</a></li>
+      </ul>
+    </nav>
+    <div class="footer-col">
+      <h3>Contacto</h3>
+      <a class="footer-wa" href="https://wa.me/56940916058" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+      <p class="footer-note">Pedidos y consultas.</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> MODELUX. Todos los derechos reservados.</span>
+    <span class="footer-bottom-links">
+      <a href="#" onclick="openCookiePrefs();return false">Preferencias de cookies</a>
+    </span>
+  </div>
 </footer>
 <script src="consent.js"></script>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
